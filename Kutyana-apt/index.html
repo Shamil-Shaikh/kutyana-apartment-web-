@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kutyana Apartment - Premium Residence Gurumandir</title>
+    
+    <!-- Meta tags for premium SEO indexing -->
+    <meta name="description" content="Beautiful bilingual dashboard for Kutyana Apartment. Located at Gurumandir, Meerut Kabba Wali Gali. 4-story luxury Block A, B, and C apartments with private secure parking.">
+    <meta name="keywords" content="Kutyana Apartment, Karachi apartments, Gurumandir apartments, Meerut kabab gali, Karachi flats, 4-story building">
+    
+    <!-- CSS Style sheets -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon (Inline building icon) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22%23cca43b%22><path d=%22M19 2H5c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 16H7v-2h10v2zm0-4H7v-2h10v2zm0-4H7V8h10v2zm-4-4H7V4h6v2z%22/></svg>">
+</head>
+<body class="lang-ur"> <!-- Default to Urdu (RTL) since user asked in Urdu -->
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <svg viewBox="0 0 24 24">
+                    <path d="M19 2H5c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 16H7v-2h10v2zm0-4H7v-2h10v2zm0-4H7V8h10v2zm-4-4H7V4h6v2z"/>
+                </svg>
+                <span data-translate="appName">کتیانہ اپارٹمنٹ</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-translate="navHome">ہوم</a></li>
+                <li><a href="#overview" class="nav-link" data-translate="navLocation">لوکیشن</a></li>
+                <li><a href="#blocks" class="nav-link" data-translate="navBlocks">بلاکس کی تفصیلات</a></li>
+                <li><a href="#parking" class="nav-link" data-translate="navParking">پارکنگ ایریا</a></li>
+                <li><a href="#inquiry" class="nav-link" data-translate="navContact">رابطہ کریں</a></li>
+            </ul>
+            
+            <div class="nav-right">
+                <div class="lang-toggle-container">
+                    <button class="lang-btn active" id="lang-btn-ur">اردو</button>
+                    <button class="lang-btn" id="lang-btn-en">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width: 14px; height: 14px; margin-bottom: -2px;">
+                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                    </svg>
+                    <span data-translate="heroTag">کراچی میں رہائش کا بہترین انتخاب</span>
+                </div>
+                <h1 class="hero-title" data-translate="heroTitle">پرامن اور معیاری زندگی <span>کتیانہ اپارٹمنٹ</span> میں</h1>
+                <p class="hero-desc" data-translate="heroDesc">
+                    ایک جدید، محفوظ اور فیملی کے لیے موزوں رہائشی پروجیکٹ جس میں بلاک A، بلاک B اور بلاک C شامل ہیں۔ اس اپارٹمنٹ میں وسیع پارکنگ ایریا، 24 گھنٹے سہولیات اور گرومندر کی بہترین لوکیشن موجود ہے۔
+                </p>
+                <div class="hero-actions">
+                    <a href="#blocks" class="glow-btn">
+                        <span data-translate="heroBtnExplore">بلاکس دیکھیں</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width: 16px; height: 16px;">
+                            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+                        </svg>
+                    </a>
+                    <a href="#inquiry" class="secondary-btn" data-translate="heroBtnVisit">ویزٹ بک کریں</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <div class="building-showcase-card">
+                    <div class="building-outline">
+                        <div class="building-outline-floor">
+                            <span data-translate="floor4">چوتھی منزل (4th Floor)</span>
+                        </div>
+                        <div class="building-outline-floor">
+                            <span data-translate="floor3">تیسری منزل (3rd Floor)</span>
+                        </div>
+                        <div class="building-outline-floor">
+                            <span data-translate="floor2">دوسری منزل (2nd Floor)</span>
+                        </div>
+                        <div class="building-outline-floor">
+                            <span data-translate="floor1">پہلی منزل (1st Floor)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="building-stat-row">
+                        <div class="stat-item">
+                            <h4>3</h4>
+                            <p data-translate="statBlocks">کل بلاکس</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>4</h4>
+                            <p data-translate="statFloors">منزلیں / ہر بلاک</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>24</h4>
+                            <p data-translate="statParking">پارکنگ کی جگہیں</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Overview Section -->
+    <section id="overview" class="section-padding">
+        <div class="container overview-grid">
+            <div class="overview-card-visual">
+                <div class="overview-map-placeholder">
+                    <!-- Stylized Vector Map representation of Gurumandir and Meerut Kabab Lane -->
+                    <div class="map-svg-grid"></div>
+                    <div class="map-road road-h"></div>
+                    <div class="map-road road-v"></div>
+                    
+                    <span class="landmark-label landmark-1" data-translate="locationLandmark1">گرومندر چورنگی</span>
+                    <span class="landmark-label landmark-2" data-translate="locationLandmark2">میرٹھ کباب ہاؤس</span>
+                    
+                    <div class="map-pin">
+                        <div class="pin-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                            </svg>
+                        </div>
+                        <div class="pin-pulse"></div>
+                        <div class="map-label" data-translate="appName">کتیانہ اپارٹمنٹ</div>
+                    </div>
+                </div>
+                
+                <div class="map-info-footer">
+                    <div>
+                        <span data-translate="locationNear">کے بالکل قریب</span>: <strong>Meerut Kabab Chowk</strong>
+                    </div>
+                    <div data-translate="locationCity">کراچی، پاکستان</div>
+                </div>
+            </div>
+            
+            <div class="overview-text">
+                <h2 class="overview-title section-title" style="text-align: left; margin-bottom: 20px;">
+                    <span data-translate="ovTitle">بہترین لوکیشن، جدید ترین سہولیات</span>
+                </h2>
+                <p data-translate="ovDesc">
+                    کتیانہ اپارٹمنٹ گرومندر کی مشہور میرٹھ کباب والی گلی میں واقع ہے۔ یہ پروجیکٹ شہر کے وسط میں ہونے کی وجہ سے ہسپتالوں، تعلیمی اداروں اور مشہور کھانے پینے کے مراکز کے بالکل قریب ہے۔
+                </p>
+                
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width: 20px; height: 20px;">
+                                <path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm-1.25 15l-4.5-4.5 1.41-1.41 3.09 3.09 7.09-7.09 1.41 1.41-8.5 8.5z"/>
+                            </svg>
+                        </div>
+                        <p data-translate="ovFeatureWater">24 گھنٹے پانی کی فراہمی</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width: 20px; height: 20px;">
+                                <path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm-1.25 15l-4.5-4.5 1.41-1.41 3.09 3.09 7.09-7.09 1.41 1.41-8.5 8.5z"/>
+                            </svg>
+                        </div>
+                        <p data-translate="ovFeatureSecurity">سی سی ٹی وی کیمرے اور گارڈز</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width: 20px; height: 20px;">
+                                <path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm-1.25 15l-4.5-4.5 1.41-1.41 3.09 3.09 7.09-7.09 1.41 1.41-8.5 8.5z"/>
+                            </svg>
+                        </div>
+                        <p data-translate="ovFeatureGas">گیس کنکشن کی سہولت</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width: 20px; height: 20px;">
+                                <path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm-1.25 15l-4.5-4.5 1.41-1.41 3.09 3.09 7.09-7.09 1.41 1.41-8.5 8.5z"/>
+                            </svg>
+                        </div>
+                        <p data-translate="ovFeatureElectricity">بیک اپ جنریٹر</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apartment Block Explorer -->
+    <section id="blocks" class="section-padding blocks-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="blockExplorerTitle">انٹرایکٹو <span>بلاکس گائیڈ</span></h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-top: -30px; margin-bottom: 40px;" data-translate="blockTag">
+                ہر بلاک کی منزلیں اور فلیٹس دیکھنے کے لیے بلاک کا انتخاب کریں
+            </p>
+            
+            <div class="block-tabs">
+                <button class="block-tab-btn active" id="btn-block-a" data-translate="btnBlockA">بلاک A</button>
+                <button class="block-tab-btn" id="btn-block-b" data-translate="btnBlockB">بلاک B</button>
+                <button class="block-tab-btn" id="btn-block-c" data-translate="btnBlockC">بلاک C</button>
+            </div>
+            
+            <div class="block-explorer-layout">
+                <!-- Visual Building view (interactive) -->
+                <div class="visual-building-card">
+                    <div class="building-header">
+                        <h3 id="current-active-block-title">Block A</h3>
+                        <span class="building-tag">4 Floors Total</span>
+                    </div>
+                    
+                    <div class="interactive-building" id="interactive-building-view">
+                        <!-- Dynamic Floor Grid generated by JavaScript -->
+                    </div>
+                    
+                    <div class="floor-legend">
+                        <div class="legend-item">
+                            <div class="legend-color av"></div>
+                            <span data-translate="legendAvailable">دستیاب فلیٹ</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color oc"></div>
+                            <span data-translate="legendOccupied">بک شدہ / مقیم فلیٹ</span>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color re"></div>
+                            <span data-translate="legendReserved">بکنگ کے لیے محفوظ</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Detail Sidebar -->
+                <div class="detail-sidebar-card">
+                    <h3 class="sidebar-title" data-translate="sidebarHeading">فلیٹ کی معلومات</h3>
+                    
+                    <div id="flat-placeholder" class="flat-details-placeholder">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                        </svg>
+                        <p data-translate="sidebarInstruction">کسی بھی فلیٹ پر کلک کر کے اس کے بیڈ رومز، کرایہ اور بکنگ کی معلومات حاصل کریں۔</p>
+                    </div>
+                    
+                    <div id="flat-details-container" class="flat-details-view">
+                        <div class="detail-row">
+                            <span class="detail-label" data-translate="specFlatNum">فلیٹ نمبر</span>
+                            <span class="detail-value" id="det-flat-id">A - 101</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label" data-translate="specType">فلیٹ کی قسم</span>
+                            <span class="detail-value" id="det-flat-type">3 BHK</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label" data-translate="specStatus">موجودہ حالت</span>
+                            <span class="detail-value status-available" id="det-flat-status">Available</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label" data-translate="specRooms">کمرے اور باتھ روم</span>
+                            <span class="detail-value" id="det-flat-rooms">3 Beds / 2 Baths</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label" data-translate="specPrice">ماہانہ کرایہ / قیمت</span>
+                            <span class="detail-value" id="det-flat-price" style="color: var(--accent-gold);">38,000 PKR</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label" data-translate="specFeatures">اہم خصوصیات</span>
+                            <span class="detail-value" id="det-flat-feature">West Open</span>
+                        </div>
+                        
+                        <div style="margin-top: 30px;">
+                            <button id="det-book-btn" class="glow-btn" style="width: 100%; justify-content: center;" data-translate="btnBookFlat">اس فلیٹ کے بارے میں پوچھیں</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parking Lot Section -->
+    <section id="parking" class="section-padding">
+        <div class="container">
+            <h2 class="section-title" data-translate="parkingTitle">انٹرایکٹو <span>پارکنگ ایریا</span></h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-top: -30px; margin-bottom: 40px;" data-translate="parkingTag">
+                محفوظ بیسمنٹ اور گراؤنڈ پارکنگ کا نقشہ
+            </p>
+            
+            <div class="parking-grid-wrapper">
+                <div class="parking-layout">
+                    <!-- Lane 1 -->
+                    <div class="parking-lane" id="parking-lane-1">
+                        <!-- Spot elements rendered dynamically by JS -->
+                    </div>
+                    
+                    <div class="parking-driveway" data-translate="parkingDriveway">
+                        مرکزی راستہ (Driveway)
+                    </div>
+                    
+                    <!-- Lane 2 -->
+                    <div class="parking-lane" id="parking-lane-2">
+                        <!-- Spot elements rendered dynamically by JS -->
+                    </div>
+                </div>
+                
+                <div class="parking-sidebar">
+                    <div>
+                        <h3 class="sidebar-title" style="margin-bottom: 15px;" data-translate="parkingLabelSlot">پارکنگ نمبر</h3>
+                        <p id="parking-sidebar-instruct" style="color: var(--text-muted); font-size: 0.85rem;" data-translate="parkingInstruct">
+                            کسی بھی پارکنگ سلاٹ پر کلک کر کے اس کی الاٹمنٹ چیک کریں۔
+                        </p>
+                        
+                        <div id="parking-info-panel" class="parking-info-panel">
+                            <div class="detail-row">
+                                <span class="detail-label" data-translate="parkingLabelSlot">سلاٹ نمبر</span>
+                                <span class="detail-value" id="park-det-id">P-01</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-translate="parkingLabelStatus">حالت</span>
+                                <span class="detail-value status-occupied" id="park-det-status">Occupied</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-translate="parkingLabelAlloc">الاٹ شدہ بلاک/فیملی</span>
+                                <span class="detail-value" id="park-det-alloc">Block A - Resident</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" data-translate="parkingLabelVehicle">گاڑی کی قسم</span>
+                                <span class="detail-value" id="park-det-vehicle">Car (Sedan)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <ul class="parking-features-list" style="margin-top: 30px;">
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                            <span data-translate="parkingFeatureCCTV">24 گھنٹے کیمروں کی نگرانی</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                            <span data-translate="parkingFeatureGuard">مستعد سیکیورٹی گارڈز</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                            <span data-translate="parkingFeatureEntry">ریمپ اور الیکٹرانک انٹری گیٹ</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Inquiry Section -->
+    <section id="inquiry" class="section-padding footer-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="contactTitle">رابطہ کریں اور <span>ویزٹ شیڈول کریں</span></h2>
+            
+            <div class="contact-grid">
+                <!-- Contact Form Card -->
+                <div class="contact-card">
+                    <form id="inquiry-form">
+                        <div class="contact-form-group">
+                            <div class="form-field">
+                                <label for="contact-name-input" data-translate="contactName">آپ کا پورا نام</label>
+                                <input type="text" id="contact-name-input" placeholder="آپ کا پورا نام" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-phone-input" data-translate="contactPhone">فون نمبر</label>
+                                <input type="tel" id="contact-phone-input" placeholder="فون نمبر" required>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form-group">
+                            <div class="form-field">
+                                <label for="contact-block" data-translate="contactSelectBlock">بلاک کا انتخاب کریں</label>
+                                <select id="contact-block" style="background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-color); padding: 12px 16px; border-radius: var(--border-radius-md); color: var(--text-primary); outline: none;">
+                                    <option value="A">Block A</option>
+                                    <option value="B">Block B</option>
+                                    <option value="C">Block C</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-floor" data-translate="contactSelectFloor">منزل کا انتخاب کریں</label>
+                                <select id="contact-floor" style="background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-color); padding: 12px 16px; border-radius: var(--border-radius-md); color: var(--text-primary); outline: none;">
+                                    <option value="1">1st Floor</option>
+                                    <option value="2">2nd Floor</option>
+                                    <option value="3">3rd Floor</option>
+                                    <option value="4">4th Floor</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form-group" style="margin-bottom: 0;">
+                            <div class="form-field full-width">
+                                <label for="contact-message" data-translate="contactMsg">آپ کا پیغام</label>
+                                <textarea id="contact-message" rows="4" placeholder="میں معلومات حاصل کرنا چاہتا ہوں..." required></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="form-submit-row">
+                            <button type="submit" class="glow-btn" data-translate="btnSubmit">پیغام بھیجیں</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact info details -->
+                <div class="contact-info-column">
+                    <h3 data-translate="contactInfoHeading" style="font-size: 1.5rem; font-weight: 700; margin-bottom: 20px;">معلومات کا دفتر</h3>
+                    
+                    <div class="info-cards-wrapper">
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            </div>
+                            <div class="info-card-content">
+                                <h4 data-translate="infoAddressTitle">ہمارا پتہ</h4>
+                                <p data-translate="infoAddressDesc">کتیانہ اپارٹمنٹ، میرٹھ کباب والی گلی، گرومندر، کراچی، پاکستان</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.57a1.985 1.985 0 0 0-2.28.49l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.59l2.2-2.2c.28-.28.36-.67.25-1.02C7.87 6.4 7.66 5.18 7.66 3.97c0-1.1-.9-2-2-2H3c-1.1 0-2 .9-2 2 0 10.49 8.51 19 19 19 1.1 0 2-.9 2-2v-3.59c0-1.1-.9-2-2-2z"/></svg>
+                            </div>
+                            <div class="info-card-content">
+                                <h4 data-translate="infoPhoneTitle">بکنگ آفس فون</h4>
+                                <p data-translate="infoPhoneDesc">+92 21 34567890 / +92 300 1234567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            </div>
+                            <div class="info-card-content">
+                                <h4 data-translate="infoEmailTitle">آفیشل ای میل</h4>
+                                <p data-translate="infoEmailDesc">info@kutyana-apartment.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom copyrights -->
+            <div class="footer-bottom">
+                <span data-translate="copyright">© 2026 کتیانہ اپارٹمنٹ۔ جملہ حقوق محفوظ ہیں۔</span>
+                <ul class="footer-bottom-links">
+                    <li><a href="#" data-translate="terms">شرائط و ضوابط</a></li>
+                    <li><a href="#" data-translate="privacy">رازداری کی پالیسی</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript script bundle link -->
+    <script src="script.js"></script>
+</body>
+</html>

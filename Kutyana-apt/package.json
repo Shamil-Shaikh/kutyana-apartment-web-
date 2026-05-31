@@ -1,0 +1,17 @@
+{
+  "name": "kutyana-apartment-website",
+  "version": "1.0.0",
+  "description": "Bilingual premium website for Kutyana Apartment, Gurumandir, Karachi.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y browser-sync start --server --files \"*.html, *.css, *.js\""
+  },
+  "keywords": [
+    "kutyana",
+    "apartment",
+    "karachi",
+    "bilingual"
+  ],
+  "author": "Antigravity AI",
+  "license": "ISC"
+}
